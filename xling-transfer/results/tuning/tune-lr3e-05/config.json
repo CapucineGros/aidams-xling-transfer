@@ -1,0 +1,23 @@
+{
+  "name": "tune-lr3e-05",
+  "model_name": "xlm-roberta-base",
+  "seed": 42,
+  "train_size": 10000,
+  "epochs": 2,
+  "lr": 3e-05,
+  "batch_size": 32,
+  "max_len": 128,
+  "warmup": 0.1,
+  "weight_decay": 0.01,
+  "dropout": 0.1,
+  "freeze": "none",
+  "train_lang": "en",
+  "device": "auto",
+  "eval_langs": [
+    "en"
+  ],
+  "eval_split": "validation",
+  "eval_limit": null,
+  "save_checkpoint": false,
+  "out_dir": "results/tuning"
+}

@@ -1,0 +1,41 @@
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 11993.12it/s]
+[transformers] [1mXLMRobertaModel LOAD REPORT[0m from: xlm-roberta-base
+Key                         | Status     |  | 
+----------------------------+------------+--+-
+lm_head.dense.weight        | UNEXPECTED |  | 
+lm_head.dense.bias          | UNEXPECTED |  | 
+lm_head.bias                | UNEXPECTED |  | 
+roberta.pooler.dense.bias   | UNEXPECTED |  | 
+lm_head.layer_norm.bias     | UNEXPECTED |  | 
+lm_head.layer_norm.weight   | UNEXPECTED |  | 
+roberta.pooler.dense.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[xlmr-main] epoch 1 step 50/625 loss 1.1051
+[xlmr-main] epoch 1 step 100/625 loss 1.1027
+[xlmr-main] epoch 1 step 150/625 loss 1.0996
+[xlmr-main] epoch 1 step 200/625 loss 1.0869
+[xlmr-main] epoch 1 step 250/625 loss 1.0717
+[xlmr-main] epoch 1 step 300/625 loss 1.0536
+[xlmr-main] epoch 1 step 350/625 loss 1.0292
+[xlmr-main] epoch 1 step 400/625 loss 1.0102
+[xlmr-main] epoch 1 step 450/625 loss 0.9878
+[xlmr-main] epoch 1 step 500/625 loss 0.9708
+[xlmr-main] epoch 1 step 550/625 loss 0.9517
+[xlmr-main] epoch 1 step 600/625 loss 0.9348
+[xlmr-main] epoch 1: loss 0.9277  dev-en acc 0.7285
+[xlmr-main] epoch 2 step 50/625 loss 0.6759
+[xlmr-main] epoch 2 step 100/625 loss 0.6607
+[xlmr-main] epoch 2 step 150/625 loss 0.6520
+[xlmr-main] epoch 2 step 200/625 loss 0.6515
+[xlmr-main] epoch 2 step 250/625 loss 0.6495
+[xlmr-main] epoch 2 step 300/625 loss 0.6470
+[xlmr-main] epoch 2 step 350/625 loss 0.6419
+[xlmr-main] epoch 2 step 400/625 loss 0.6425
+[xlmr-main] epoch 2 step 450/625 loss 0.6395
+[xlmr-main] epoch 2 step 500/625 loss 0.6378
+[xlmr-main] epoch 2 step 550/625 loss 0.6320
+[xlmr-main] epoch 2 step 600/625 loss 0.6304
+[xlmr-main] epoch 2: loss 0.6304  dev-en acc 0.7414
+[xlmr-main] avg acc over 15 langs: 0.6563  (5.4 min train)

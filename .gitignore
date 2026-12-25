@@ -1,0 +1,9 @@
+xling-transfer/.venv/
+xling-transfer/__pycache__/
+xling-transfer/*.pyc
+xling-transfer/models/checkpoints/
+xling-transfer/data/raw/
+xling-transfer/.pytest_cache/
+xling-transfer/.ipynb_checkpoints/
+originals/
+demo/

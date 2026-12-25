@@ -1,0 +1,41 @@
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 9253.14it/s]
+[transformers] [1mXLMRobertaModel LOAD REPORT[0m from: xlm-roberta-base
+Key                         | Status     |  | 
+----------------------------+------------+--+-
+lm_head.bias                | UNEXPECTED |  | 
+roberta.pooler.dense.weight | UNEXPECTED |  | 
+lm_head.layer_norm.bias     | UNEXPECTED |  | 
+lm_head.layer_norm.weight   | UNEXPECTED |  | 
+lm_head.dense.bias          | UNEXPECTED |  | 
+roberta.pooler.dense.bias   | UNEXPECTED |  | 
+lm_head.dense.weight        | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[xlmr-src-zh-seed43] epoch 1 step 50/625 loss 1.0997
+[xlmr-src-zh-seed43] epoch 1 step 100/625 loss 1.1003
+[xlmr-src-zh-seed43] epoch 1 step 150/625 loss 1.0997
+[xlmr-src-zh-seed43] epoch 1 step 200/625 loss 1.1006
+[xlmr-src-zh-seed43] epoch 1 step 250/625 loss 1.1010
+[xlmr-src-zh-seed43] epoch 1 step 300/625 loss 1.1008
+[xlmr-src-zh-seed43] epoch 1 step 350/625 loss 1.1010
+[xlmr-src-zh-seed43] epoch 1 step 400/625 loss 1.1004
+[xlmr-src-zh-seed43] epoch 1 step 450/625 loss 1.1003
+[xlmr-src-zh-seed43] epoch 1 step 500/625 loss 1.1002
+[xlmr-src-zh-seed43] epoch 1 step 550/625 loss 1.1004
+[xlmr-src-zh-seed43] epoch 1 step 600/625 loss 1.1004
+[xlmr-src-zh-seed43] epoch 1: loss 1.1004  dev-en acc 0.3333
+[xlmr-src-zh-seed43] epoch 2 step 50/625 loss 1.1058
+[xlmr-src-zh-seed43] epoch 2 step 100/625 loss 1.1039
+[xlmr-src-zh-seed43] epoch 2 step 150/625 loss 1.1033
+[xlmr-src-zh-seed43] epoch 2 step 200/625 loss 1.1027
+[xlmr-src-zh-seed43] epoch 2 step 250/625 loss 1.1022
+[xlmr-src-zh-seed43] epoch 2 step 300/625 loss 1.1016
+[xlmr-src-zh-seed43] epoch 2 step 350/625 loss 1.1016
+[xlmr-src-zh-seed43] epoch 2 step 400/625 loss 1.1015
+[xlmr-src-zh-seed43] epoch 2 step 450/625 loss 1.1016
+[xlmr-src-zh-seed43] epoch 2 step 500/625 loss 1.1019
+[xlmr-src-zh-seed43] epoch 2 step 550/625 loss 1.1016
+[xlmr-src-zh-seed43] epoch 2 step 600/625 loss 1.1016
+[xlmr-src-zh-seed43] epoch 2: loss 1.1015  dev-en acc 0.3333
+[xlmr-src-zh-seed43] avg acc over 15 langs: 0.3333  (6.5 min train)

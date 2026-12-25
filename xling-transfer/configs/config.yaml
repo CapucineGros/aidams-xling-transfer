@@ -1,0 +1,15 @@
+# Main configuration: XLM-R base fine-tuned on English XNLI only.
+name: xlmr-main
+model_name: xlm-roberta-base
+seed: 42
+train_size: 20000      # English training pairs (class-balanced subsample)
+epochs: 2
+lr: 3.0e-5          # best of {1e-5,2e-5,3e-5,5e-5} on English dev (results/tuning)
+batch_size: 32
+max_len: 128
+warmup: 0.1
+weight_decay: 0.01
+dropout: 0.1
+freeze: none           # none | embeddings | layers:K
+eval_split: test
+save_checkpoint: true

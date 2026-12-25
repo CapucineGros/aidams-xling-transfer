@@ -1,0 +1,456 @@
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 8102.99it/s]
+[transformers] [1mXLMRobertaModel LOAD REPORT[0m from: xlm-roberta-base
+Key                         | Status     |  | 
+----------------------------+------------+--+-
+roberta.pooler.dense.bias   | UNEXPECTED |  | 
+roberta.pooler.dense.weight | UNEXPECTED |  | 
+lm_head.dense.weight        | UNEXPECTED |  | 
+lm_head.bias                | UNEXPECTED |  | 
+lm_head.dense.bias          | UNEXPECTED |  | 
+lm_head.layer_norm.weight   | UNEXPECTED |  | 
+lm_head.layer_norm.bias     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[xlmr-size2000] epoch 1 step 50/63 loss 1.1094
+[xlmr-size2000] epoch 1: loss 1.1066  dev-en acc 0.3325
+[xlmr-size2000] epoch 2 step 50/63 loss 1.0981
+[xlmr-size2000] epoch 2: loss 1.0973  dev-en acc 0.3691
+[xlmr-size2000] avg acc over 15 langs: 0.3613  (0.6 min train)
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 6252.20it/s]
+[transformers] [1mXLMRobertaModel LOAD REPORT[0m from: xlm-roberta-base
+Key                         | Status     |  | 
+----------------------------+------------+--+-
+roberta.pooler.dense.bias   | UNEXPECTED |  | 
+roberta.pooler.dense.weight | UNEXPECTED |  | 
+lm_head.dense.weight        | UNEXPECTED |  | 
+lm_head.bias                | UNEXPECTED |  | 
+lm_head.dense.bias          | UNEXPECTED |  | 
+lm_head.layer_norm.weight   | UNEXPECTED |  | 
+lm_head.layer_norm.bias     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[xlmr-size5000] epoch 1 step 50/157 loss 1.1070
+[xlmr-size5000] epoch 1 step 100/157 loss 1.0999
+[xlmr-size5000] epoch 1 step 150/157 loss 1.0877
+[xlmr-size5000] epoch 1: loss 1.0860  dev-en acc 0.4586
+[xlmr-size5000] epoch 2 step 50/157 loss 1.1029
+[xlmr-size5000] epoch 2 step 100/157 loss 1.0659
+[xlmr-size5000] epoch 2 step 150/157 loss 1.0345
+[xlmr-size5000] epoch 2: loss 1.0290  dev-en acc 0.5743
+[xlmr-size5000] avg acc over 15 langs: 0.5273  (1.6 min train)
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 5954.51it/s]
+[transformers] [1mXLMRobertaModel LOAD REPORT[0m from: xlm-roberta-base
+Key                         | Status     |  | 
+----------------------------+------------+--+-
+roberta.pooler.dense.bias   | UNEXPECTED |  | 
+roberta.pooler.dense.weight | UNEXPECTED |  | 
+lm_head.dense.weight        | UNEXPECTED |  | 
+lm_head.bias                | UNEXPECTED |  | 
+lm_head.dense.bias          | UNEXPECTED |  | 
+lm_head.layer_norm.weight   | UNEXPECTED |  | 
+lm_head.layer_norm.bias     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[xlmr-size50000] epoch 1 step 50/1563 loss 1.1071
+[xlmr-size50000] epoch 1 step 100/1563 loss 1.1060
+[xlmr-size50000] epoch 1 step 150/1563 loss 1.1055
+[xlmr-size50000] epoch 1 step 200/1563 loss 1.1009
+[xlmr-size50000] epoch 1 step 250/1563 loss 1.0878
+[xlmr-size50000] epoch 1 step 300/1563 loss 1.0725
+[xlmr-size50000] epoch 1 step 350/1563 loss 1.0555
+[xlmr-size50000] epoch 1 step 400/1563 loss 1.0266
+[xlmr-size50000] epoch 1 step 450/1563 loss 1.0034
+[xlmr-size50000] epoch 1 step 500/1563 loss 0.9862
+[xlmr-size50000] epoch 1 step 550/1563 loss 0.9669
+[xlmr-size50000] epoch 1 step 600/1563 loss 0.9513
+[xlmr-size50000] epoch 1 step 650/1563 loss 0.9340
+[xlmr-size50000] epoch 1 step 700/1563 loss 0.9199
+[xlmr-size50000] epoch 1 step 750/1563 loss 0.9044
+[xlmr-size50000] epoch 1 step 800/1563 loss 0.8914
+[xlmr-size50000] epoch 1 step 850/1563 loss 0.8825
+[xlmr-size50000] epoch 1 step 900/1563 loss 0.8711
+[xlmr-size50000] epoch 1 step 950/1563 loss 0.8598
+[xlmr-size50000] epoch 1 step 1000/1563 loss 0.8495
+[xlmr-size50000] epoch 1 step 1050/1563 loss 0.8398
+[xlmr-size50000] epoch 1 step 1100/1563 loss 0.8313
+[xlmr-size50000] epoch 1 step 1150/1563 loss 0.8232
+[xlmr-size50000] epoch 1 step 1200/1563 loss 0.8169
+[xlmr-size50000] epoch 1 step 1250/1563 loss 0.8096
+[xlmr-size50000] epoch 1 step 1300/1563 loss 0.8040
+[xlmr-size50000] epoch 1 step 1350/1563 loss 0.7974
+[xlmr-size50000] epoch 1 step 1400/1563 loss 0.7895
+[xlmr-size50000] epoch 1 step 1450/1563 loss 0.7837
+[xlmr-size50000] epoch 1 step 1500/1563 loss 0.7781
+[xlmr-size50000] epoch 1 step 1550/1563 loss 0.7724
+[xlmr-size50000] epoch 1: loss 0.7714  dev-en acc 0.7506
+[xlmr-size50000] epoch 2 step 50/1563 loss 0.5035
+[xlmr-size50000] epoch 2 step 100/1563 loss 0.5080
+[xlmr-size50000] epoch 2 step 150/1563 loss 0.5149
+[xlmr-size50000] epoch 2 step 200/1563 loss 0.5183
+[xlmr-size50000] epoch 2 step 250/1563 loss 0.5163
+[xlmr-size50000] epoch 2 step 300/1563 loss 0.5141
+[xlmr-size50000] epoch 2 step 350/1563 loss 0.5102
+[xlmr-size50000] epoch 2 step 400/1563 loss 0.5105
+[xlmr-size50000] epoch 2 step 450/1563 loss 0.5091
+[xlmr-size50000] epoch 2 step 500/1563 loss 0.5074
+[xlmr-size50000] epoch 2 step 550/1563 loss 0.5081
+[xlmr-size50000] epoch 2 step 600/1563 loss 0.5063
+[xlmr-size50000] epoch 2 step 650/1563 loss 0.5067
+[xlmr-size50000] epoch 2 step 700/1563 loss 0.5081
+[xlmr-size50000] epoch 2 step 750/1563 loss 0.5063
+[xlmr-size50000] epoch 2 step 800/1563 loss 0.5031
+[xlmr-size50000] epoch 2 step 850/1563 loss 0.5013
+[xlmr-size50000] epoch 2 step 900/1563 loss 0.5012
+[xlmr-size50000] epoch 2 step 950/1563 loss 0.5013
+[xlmr-size50000] epoch 2 step 1000/1563 loss 0.5007
+[xlmr-size50000] epoch 2 step 1050/1563 loss 0.4991
+[xlmr-size50000] epoch 2 step 1100/1563 loss 0.4991
+[xlmr-size50000] epoch 2 step 1150/1563 loss 0.4970
+[xlmr-size50000] epoch 2 step 1200/1563 loss 0.4957
+[xlmr-size50000] epoch 2 step 1250/1563 loss 0.4954
+[xlmr-size50000] epoch 2 step 1300/1563 loss 0.4948
+[xlmr-size50000] epoch 2 step 1350/1563 loss 0.4941
+[xlmr-size50000] epoch 2 step 1400/1563 loss 0.4926
+[xlmr-size50000] epoch 2 step 1450/1563 loss 0.4913
+[xlmr-size50000] epoch 2 step 1500/1563 loss 0.4911
+[xlmr-size50000] epoch 2 step 1550/1563 loss 0.4917
+[xlmr-size50000] epoch 2: loss 0.4916  dev-en acc 0.7896
+[xlmr-size50000] avg acc over 15 langs: 0.7023  (17.1 min train)
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 8052.92it/s]
+[transformers] [1mXLMRobertaModel LOAD REPORT[0m from: xlm-roberta-base
+Key                         | Status     |  | 
+----------------------------+------------+--+-
+roberta.pooler.dense.bias   | UNEXPECTED |  | 
+roberta.pooler.dense.weight | UNEXPECTED |  | 
+lm_head.dense.weight        | UNEXPECTED |  | 
+lm_head.bias                | UNEXPECTED |  | 
+lm_head.dense.bias          | UNEXPECTED |  | 
+lm_head.layer_norm.weight   | UNEXPECTED |  | 
+lm_head.layer_norm.bias     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[xlmr-freeze-emb] epoch 1 step 50/625 loss 1.1054
+[xlmr-freeze-emb] epoch 1 step 100/625 loss 1.1040
+[xlmr-freeze-emb] epoch 1 step 150/625 loss 1.0979
+[xlmr-freeze-emb] epoch 1 step 200/625 loss 1.0910
+[xlmr-freeze-emb] epoch 1 step 250/625 loss 1.0841
+[xlmr-freeze-emb] epoch 1 step 300/625 loss 1.0722
+[xlmr-freeze-emb] epoch 1 step 350/625 loss 1.0536
+[xlmr-freeze-emb] epoch 1 step 400/625 loss 1.0360
+[xlmr-freeze-emb] epoch 1 step 450/625 loss 1.0147
+[xlmr-freeze-emb] epoch 1 step 500/625 loss 0.9964
+[xlmr-freeze-emb] epoch 1 step 550/625 loss 0.9761
+[xlmr-freeze-emb] epoch 1 step 600/625 loss 0.9581
+[xlmr-freeze-emb] epoch 1: loss 0.9501  dev-en acc 0.7301
+[xlmr-freeze-emb] epoch 2 step 50/625 loss 0.6778
+[xlmr-freeze-emb] epoch 2 step 100/625 loss 0.6535
+[xlmr-freeze-emb] epoch 2 step 150/625 loss 0.6432
+[xlmr-freeze-emb] epoch 2 step 200/625 loss 0.6408
+[xlmr-freeze-emb] epoch 2 step 250/625 loss 0.6351
+[xlmr-freeze-emb] epoch 2 step 300/625 loss 0.6386
+[xlmr-freeze-emb] epoch 2 step 350/625 loss 0.6319
+[xlmr-freeze-emb] epoch 2 step 400/625 loss 0.6321
+[xlmr-freeze-emb] epoch 2 step 450/625 loss 0.6294
+[xlmr-freeze-emb] epoch 2 step 500/625 loss 0.6271
+[xlmr-freeze-emb] epoch 2 step 550/625 loss 0.6228
+[xlmr-freeze-emb] epoch 2 step 600/625 loss 0.6216
+[xlmr-freeze-emb] epoch 2: loss 0.6216  dev-en acc 0.7546
+[xlmr-freeze-emb] avg acc over 15 langs: 0.6794  (5.4 min train)
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 7914.54it/s]
+[transformers] [1mXLMRobertaModel LOAD REPORT[0m from: xlm-roberta-base
+Key                         | Status     |  | 
+----------------------------+------------+--+-
+roberta.pooler.dense.bias   | UNEXPECTED |  | 
+roberta.pooler.dense.weight | UNEXPECTED |  | 
+lm_head.dense.weight        | UNEXPECTED |  | 
+lm_head.bias                | UNEXPECTED |  | 
+lm_head.dense.bias          | UNEXPECTED |  | 
+lm_head.layer_norm.weight   | UNEXPECTED |  | 
+lm_head.layer_norm.bias     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[xlmr-freeze-l6] epoch 1 step 50/625 loss 1.1053
+[xlmr-freeze-l6] epoch 1 step 100/625 loss 1.1033
+[xlmr-freeze-l6] epoch 1 step 150/625 loss 1.0971
+[xlmr-freeze-l6] epoch 1 step 200/625 loss 1.0892
+[xlmr-freeze-l6] epoch 1 step 250/625 loss 1.0716
+[xlmr-freeze-l6] epoch 1 step 300/625 loss 1.0550
+[xlmr-freeze-l6] epoch 1 step 350/625 loss 1.0308
+[xlmr-freeze-l6] epoch 1 step 400/625 loss 1.0071
+[xlmr-freeze-l6] epoch 1 step 450/625 loss 0.9847
+[xlmr-freeze-l6] epoch 1 step 500/625 loss 0.9668
+[xlmr-freeze-l6] epoch 1 step 550/625 loss 0.9491
+[xlmr-freeze-l6] epoch 1 step 600/625 loss 0.9345
+[xlmr-freeze-l6] epoch 1: loss 0.9288  dev-en acc 0.7104
+[xlmr-freeze-l6] epoch 2 step 50/625 loss 0.7395
+[xlmr-freeze-l6] epoch 2 step 100/625 loss 0.7151
+[xlmr-freeze-l6] epoch 2 step 150/625 loss 0.7073
+[xlmr-freeze-l6] epoch 2 step 200/625 loss 0.6995
+[xlmr-freeze-l6] epoch 2 step 250/625 loss 0.6951
+[xlmr-freeze-l6] epoch 2 step 300/625 loss 0.6926
+[xlmr-freeze-l6] epoch 2 step 350/625 loss 0.6860
+[xlmr-freeze-l6] epoch 2 step 400/625 loss 0.6859
+[xlmr-freeze-l6] epoch 2 step 450/625 loss 0.6812
+[xlmr-freeze-l6] epoch 2 step 500/625 loss 0.6782
+[xlmr-freeze-l6] epoch 2 step 550/625 loss 0.6735
+[xlmr-freeze-l6] epoch 2 step 600/625 loss 0.6717
+[xlmr-freeze-l6] epoch 2: loss 0.6712  dev-en acc 0.7297
+Could not reach the Hub ([Errno 8] nodename nor servname provided, or not known). Using cached commit hash for 'xlm-roberta-base'.
+'[Errno 8] nodename nor servname provided, or not known' thrown while requesting GET https://huggingface.co/api/models/xlm-roberta-base/tree/main/additional_chat_templates
+Retrying in 1s [Retry 1/5].
+'[Errno 8] nodename nor servname provided, or not known' thrown while requesting GET https://huggingface.co/api/models/xlm-roberta-base/tree/main/additional_chat_templates
+Retrying in 2s [Retry 2/5].
+'[Errno 8] nodename nor servname provided, or not known' thrown while requesting GET https://huggingface.co/api/models/xlm-roberta-base/tree/main/additional_chat_templates
+Retrying in 4s [Retry 3/5].
+'[Errno 8] nodename nor servname provided, or not known' thrown while requesting GET https://huggingface.co/api/models/xlm-roberta-base/tree/main/additional_chat_templates
+Retrying in 8s [Retry 4/5].
+'[Errno 8] nodename nor servname provided, or not known' thrown while requesting GET https://huggingface.co/api/models/xlm-roberta-base/tree/main/additional_chat_templates
+Retrying in 8s [Retry 5/5].
+'[Errno 8] nodename nor servname provided, or not known' thrown while requesting GET https://huggingface.co/api/models/xlm-roberta-base/tree/main/additional_chat_templates
+'[Errno 8] nodename nor servname provided, or not known' thrown while requesting GET https://huggingface.co/api/models/xlm-roberta-base/tree/main
+Retrying in 1s [Retry 1/5].
+'[Errno 8] nodename nor servname provided, or not known' thrown while requesting GET https://huggingface.co/api/models/xlm-roberta-base/tree/main
+Retrying in 2s [Retry 2/5].
+'[Errno 8] nodename nor servname provided, or not known' thrown while requesting GET https://huggingface.co/api/models/xlm-roberta-base/tree/main
+Retrying in 4s [Retry 3/5].
+'[Errno 8] nodename nor servname provided, or not known' thrown while requesting GET https://huggingface.co/api/models/xlm-roberta-base/tree/main
+Retrying in 8s [Retry 4/5].
+'[Errno 8] nodename nor servname provided, or not known' thrown while requesting GET https://huggingface.co/api/models/xlm-roberta-base/tree/main
+Retrying in 8s [Retry 5/5].
+'[Errno 8] nodename nor servname provided, or not known' thrown while requesting GET https://huggingface.co/api/models/xlm-roberta-base/tree/main
+Could not reach the Hub ([Errno 8] nodename nor servname provided, or not known). Using cached commit hash for 'xlm-roberta-base'.
+[xlmr-freeze-l6] avg acc over 15 langs: 0.6500  (3.8 min train)
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 6100.96it/s]
+[transformers] [1mXLMRobertaModel LOAD REPORT[0m from: xlm-roberta-base
+Key                         | Status     |  | 
+----------------------------+------------+--+-
+roberta.pooler.dense.bias   | UNEXPECTED |  | 
+roberta.pooler.dense.weight | UNEXPECTED |  | 
+lm_head.dense.weight        | UNEXPECTED |  | 
+lm_head.bias                | UNEXPECTED |  | 
+lm_head.dense.bias          | UNEXPECTED |  | 
+lm_head.layer_norm.weight   | UNEXPECTED |  | 
+lm_head.layer_norm.bias     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[xlmr-src-de] epoch 1 step 50/625 loss 1.1071
+[xlmr-src-de] epoch 1 step 100/625 loss 1.1041
+[xlmr-src-de] epoch 1 step 150/625 loss 1.1029
+[xlmr-src-de] epoch 1 step 200/625 loss 1.1021
+[xlmr-src-de] epoch 1 step 250/625 loss 1.1035
+[xlmr-src-de] epoch 1 step 300/625 loss 1.1033
+[xlmr-src-de] epoch 1 step 350/625 loss 1.1020
+[xlmr-src-de] epoch 1 step 400/625 loss 1.0990
+[xlmr-src-de] epoch 1 step 450/625 loss 1.0961
+[xlmr-src-de] epoch 1 step 500/625 loss 1.0920
+[xlmr-src-de] epoch 1 step 550/625 loss 1.0842
+[xlmr-src-de] epoch 1 step 600/625 loss 1.0755
+[xlmr-src-de] epoch 1: loss 1.0692  dev-en acc 0.5976
+[xlmr-src-de] epoch 2 step 50/625 loss 0.9153
+[xlmr-src-de] epoch 2 step 100/625 loss 0.9114
+[xlmr-src-de] epoch 2 step 150/625 loss 0.9096
+[xlmr-src-de] epoch 2 step 200/625 loss 0.9004
+[xlmr-src-de] epoch 2 step 250/625 loss 0.8886
+[xlmr-src-de] epoch 2 step 300/625 loss 0.8779
+[xlmr-src-de] epoch 2 step 350/625 loss 0.8711
+[xlmr-src-de] epoch 2 step 400/625 loss 0.8669
+[xlmr-src-de] epoch 2 step 450/625 loss 0.8601
+[xlmr-src-de] epoch 2 step 500/625 loss 0.8562
+[xlmr-src-de] epoch 2 step 550/625 loss 0.8510
+[xlmr-src-de] epoch 2 step 600/625 loss 0.8463
+[xlmr-src-de] epoch 2: loss 0.8454  dev-en acc 0.7137
+[xlmr-src-de] avg acc over 15 langs: 0.6464  (9.6 min train)
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 7755.56it/s]
+[transformers] [1mXLMRobertaModel LOAD REPORT[0m from: xlm-roberta-base
+Key                         | Status     |  | 
+----------------------------+------------+--+-
+roberta.pooler.dense.bias   | UNEXPECTED |  | 
+roberta.pooler.dense.weight | UNEXPECTED |  | 
+lm_head.dense.weight        | UNEXPECTED |  | 
+lm_head.bias                | UNEXPECTED |  | 
+lm_head.dense.bias          | UNEXPECTED |  | 
+lm_head.layer_norm.weight   | UNEXPECTED |  | 
+lm_head.layer_norm.bias     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[xlmr-src-ru] epoch 1 step 50/625 loss 1.1024
+[xlmr-src-ru] epoch 1 step 100/625 loss 1.1027
+[xlmr-src-ru] epoch 1 step 150/625 loss 1.1011
+[xlmr-src-ru] epoch 1 step 200/625 loss 1.0947
+[xlmr-src-ru] epoch 1 step 250/625 loss 1.0889
+[xlmr-src-ru] epoch 1 step 300/625 loss 1.0802
+[xlmr-src-ru] epoch 1 step 350/625 loss 1.0659
+[xlmr-src-ru] epoch 1 step 400/625 loss 1.0510
+[xlmr-src-ru] epoch 1 step 450/625 loss 1.0345
+[xlmr-src-ru] epoch 1 step 500/625 loss 1.0204
+[xlmr-src-ru] epoch 1 step 550/625 loss 1.0055
+[xlmr-src-ru] epoch 1 step 600/625 loss 0.9922
+[xlmr-src-ru] epoch 1: loss 0.9859  dev-en acc 0.7108
+[xlmr-src-ru] epoch 2 step 50/625 loss 0.7815
+[xlmr-src-ru] epoch 2 step 100/625 loss 0.7798
+[xlmr-src-ru] epoch 2 step 150/625 loss 0.7701
+[xlmr-src-ru] epoch 2 step 200/625 loss 0.7610
+[xlmr-src-ru] epoch 2 step 250/625 loss 0.7547
+[xlmr-src-ru] epoch 2 step 300/625 loss 0.7529
+[xlmr-src-ru] epoch 2 step 350/625 loss 0.7483
+[xlmr-src-ru] epoch 2 step 400/625 loss 0.7480
+[xlmr-src-ru] epoch 2 step 450/625 loss 0.7430
+[xlmr-src-ru] epoch 2 step 500/625 loss 0.7404
+[xlmr-src-ru] epoch 2 step 550/625 loss 0.7366
+[xlmr-src-ru] epoch 2 step 600/625 loss 0.7341
+[xlmr-src-ru] epoch 2: loss 0.7339  dev-en acc 0.7402
+[xlmr-src-ru] avg acc over 15 langs: 0.6728  (6.5 min train)
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 8408.67it/s]
+[transformers] [1mXLMRobertaModel LOAD REPORT[0m from: xlm-roberta-base
+Key                         | Status     |  | 
+----------------------------+------------+--+-
+roberta.pooler.dense.bias   | UNEXPECTED |  | 
+roberta.pooler.dense.weight | UNEXPECTED |  | 
+lm_head.dense.weight        | UNEXPECTED |  | 
+lm_head.bias                | UNEXPECTED |  | 
+lm_head.dense.bias          | UNEXPECTED |  | 
+lm_head.layer_norm.weight   | UNEXPECTED |  | 
+lm_head.layer_norm.bias     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[xlmr-src-zh] epoch 1 step 50/625 loss 1.1039
+[xlmr-src-zh] epoch 1 step 100/625 loss 1.1038
+[xlmr-src-zh] epoch 1 step 150/625 loss 1.1000
+[xlmr-src-zh] epoch 1 step 200/625 loss 1.1003
+[xlmr-src-zh] epoch 1 step 250/625 loss 1.1012
+[xlmr-src-zh] epoch 1 step 300/625 loss 1.1021
+[xlmr-src-zh] epoch 1 step 350/625 loss 1.1023
+[xlmr-src-zh] epoch 1 step 400/625 loss 1.1019
+[xlmr-src-zh] epoch 1 step 450/625 loss 1.1017
+[xlmr-src-zh] epoch 1 step 500/625 loss 1.1018
+[xlmr-src-zh] epoch 1 step 550/625 loss 1.1015
+[xlmr-src-zh] epoch 1 step 600/625 loss 1.1017
+[xlmr-src-zh] epoch 1: loss 1.1017  dev-en acc 0.3333
+[xlmr-src-zh] epoch 2 step 50/625 loss 1.1037
+[xlmr-src-zh] epoch 2 step 100/625 loss 1.1044
+[xlmr-src-zh] epoch 2 step 150/625 loss 1.1033
+[xlmr-src-zh] epoch 2 step 200/625 loss 1.1025
+[xlmr-src-zh] epoch 2 step 250/625 loss 1.1026
+[xlmr-src-zh] epoch 2 step 300/625 loss 1.1022
+[xlmr-src-zh] epoch 2 step 350/625 loss 1.1020
+[xlmr-src-zh] epoch 2 step 400/625 loss 1.1015
+[xlmr-src-zh] epoch 2 step 450/625 loss 1.0992
+[xlmr-src-zh] epoch 2 step 500/625 loss 1.0951
+[xlmr-src-zh] epoch 2 step 550/625 loss 1.0908
+[xlmr-src-zh] epoch 2 step 600/625 loss 1.0853
+[xlmr-src-zh] epoch 2: loss 1.0840  dev-en acc 0.4088
+Could not reach the Hub ([Errno 8] nodename nor servname provided, or not known). Using cached commit hash for 'xlm-roberta-base'.
+'[Errno 8] nodename nor servname provided, or not known' thrown while requesting GET https://huggingface.co/api/models/xlm-roberta-base/tree/main/additional_chat_templates
+Retrying in 1s [Retry 1/5].
+'[Errno 8] nodename nor servname provided, or not known' thrown while requesting GET https://huggingface.co/api/models/xlm-roberta-base/tree/main/additional_chat_templates
+Retrying in 2s [Retry 2/5].
+'[Errno 8] nodename nor servname provided, or not known' thrown while requesting GET https://huggingface.co/api/models/xlm-roberta-base/tree/main/additional_chat_templates
+Retrying in 4s [Retry 3/5].
+'[Errno 8] nodename nor servname provided, or not known' thrown while requesting GET https://huggingface.co/api/models/xlm-roberta-base/tree/main/additional_chat_templates
+Retrying in 8s [Retry 4/5].
+'[Errno 8] nodename nor servname provided, or not known' thrown while requesting GET https://huggingface.co/api/models/xlm-roberta-base/tree/main/additional_chat_templates
+Retrying in 8s [Retry 5/5].
+'[Errno 8] nodename nor servname provided, or not known' thrown while requesting GET https://huggingface.co/api/models/xlm-roberta-base/tree/main/additional_chat_templates
+'[Errno 8] nodename nor servname provided, or not known' thrown while requesting GET https://huggingface.co/api/models/xlm-roberta-base/tree/main
+Retrying in 1s [Retry 1/5].
+'[Errno 8] nodename nor servname provided, or not known' thrown while requesting GET https://huggingface.co/api/models/xlm-roberta-base/tree/main
+Retrying in 2s [Retry 2/5].
+'[Errno 8] nodename nor servname provided, or not known' thrown while requesting GET https://huggingface.co/api/models/xlm-roberta-base/tree/main
+Retrying in 4s [Retry 3/5].
+'[Errno 8] nodename nor servname provided, or not known' thrown while requesting GET https://huggingface.co/api/models/xlm-roberta-base/tree/main
+Retrying in 8s [Retry 4/5].
+'[Errno 8] nodename nor servname provided, or not known' thrown while requesting GET https://huggingface.co/api/models/xlm-roberta-base/tree/main
+Retrying in 8s [Retry 5/5].
+'[Errno 8] nodename nor servname provided, or not known' thrown while requesting GET https://huggingface.co/api/models/xlm-roberta-base/tree/main
+Could not reach the Hub ([Errno 8] nodename nor servname provided, or not known). Using cached commit hash for 'xlm-roberta-base'.
+[xlmr-src-zh] avg acc over 15 langs: 0.3820  (10.9 min train)
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 9093.87it/s]
+[transformers] [1mXLMRobertaModel LOAD REPORT[0m from: xlm-roberta-base
+Key                         | Status     |  | 
+----------------------------+------------+--+-
+roberta.pooler.dense.bias   | UNEXPECTED |  | 
+roberta.pooler.dense.weight | UNEXPECTED |  | 
+lm_head.dense.weight        | UNEXPECTED |  | 
+lm_head.bias                | UNEXPECTED |  | 
+lm_head.dense.bias          | UNEXPECTED |  | 
+lm_head.layer_norm.weight   | UNEXPECTED |  | 
+lm_head.layer_norm.bias     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[xlmr-src-ar] epoch 1 step 50/625 loss 1.1018
+[xlmr-src-ar] epoch 1 step 100/625 loss 1.1000
+[xlmr-src-ar] epoch 1 step 150/625 loss 1.0970
+[xlmr-src-ar] epoch 1 step 200/625 loss 1.0947
+[xlmr-src-ar] epoch 1 step 250/625 loss 1.0915
+[xlmr-src-ar] epoch 1 step 300/625 loss 1.0824
+[xlmr-src-ar] epoch 1 step 350/625 loss 1.0713
+[xlmr-src-ar] epoch 1 step 400/625 loss 1.0622
+[xlmr-src-ar] epoch 1 step 450/625 loss 1.0496
+[xlmr-src-ar] epoch 1 step 500/625 loss 1.0388
+[xlmr-src-ar] epoch 1 step 550/625 loss 1.0277
+[xlmr-src-ar] epoch 1 step 600/625 loss 1.0190
+[xlmr-src-ar] epoch 1: loss 1.0135  dev-en acc 0.6763
+[xlmr-src-ar] epoch 2 step 50/625 loss 0.8621
+[xlmr-src-ar] epoch 2 step 100/625 loss 0.8555
+[xlmr-src-ar] epoch 2 step 150/625 loss 0.8478
+[xlmr-src-ar] epoch 2 step 200/625 loss 0.8420
+[xlmr-src-ar] epoch 2 step 250/625 loss 0.8326
+[xlmr-src-ar] epoch 2 step 300/625 loss 0.8298
+[xlmr-src-ar] epoch 2 step 350/625 loss 0.8251
+[xlmr-src-ar] epoch 2 step 400/625 loss 0.8247
+[xlmr-src-ar] epoch 2 step 450/625 loss 0.8224
+[xlmr-src-ar] epoch 2 step 500/625 loss 0.8199
+[xlmr-src-ar] epoch 2 step 550/625 loss 0.8156
+[xlmr-src-ar] epoch 2 step 600/625 loss 0.8130
+[xlmr-src-ar] epoch 2: loss 0.8122  dev-en acc 0.7116
+[xlmr-src-ar] avg acc over 15 langs: 0.6663  (6.1 min train)
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 7587.42it/s]
+[transformers] [1mXLMRobertaModel LOAD REPORT[0m from: xlm-roberta-base
+Key                         | Status     |  | 
+----------------------------+------------+--+-
+roberta.pooler.dense.bias   | UNEXPECTED |  | 
+roberta.pooler.dense.weight | UNEXPECTED |  | 
+lm_head.dense.weight        | UNEXPECTED |  | 
+lm_head.bias                | UNEXPECTED |  | 
+lm_head.dense.bias          | UNEXPECTED |  | 
+lm_head.layer_norm.weight   | UNEXPECTED |  | 
+lm_head.layer_norm.bias     | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[xlmr-src-sw] epoch 1 step 50/625 loss 1.1078
+[xlmr-src-sw] epoch 1 step 100/625 loss 1.1028
+[xlmr-src-sw] epoch 1 step 150/625 loss 1.1014
+[xlmr-src-sw] epoch 1 step 200/625 loss 1.1037
+[xlmr-src-sw] epoch 1 step 250/625 loss 1.1032
+[xlmr-src-sw] epoch 1 step 300/625 loss 1.1022
+[xlmr-src-sw] epoch 1 step 350/625 loss 1.1026
+[xlmr-src-sw] epoch 1 step 400/625 loss 1.1023
+[xlmr-src-sw] epoch 1 step 450/625 loss 1.1018
+[xlmr-src-sw] epoch 1 step 500/625 loss 1.1005
+[xlmr-src-sw] epoch 1 step 550/625 loss 1.0986
+[xlmr-src-sw] epoch 1 step 600/625 loss 1.0968
+[xlmr-src-sw] epoch 1: loss 1.0951  dev-en acc 0.4225
+[xlmr-src-sw] epoch 2 step 50/625 loss 1.0958
+[xlmr-src-sw] epoch 2 step 100/625 loss 1.0810
+[xlmr-src-sw] epoch 2 step 150/625 loss 1.0763
+[xlmr-src-sw] epoch 2 step 200/625 loss 1.0703
+[xlmr-src-sw] epoch 2 step 250/625 loss 1.0677
+[xlmr-src-sw] epoch 2 step 300/625 loss 1.0636
+[xlmr-src-sw] epoch 2 step 350/625 loss 1.0608
+[xlmr-src-sw] epoch 2 step 400/625 loss 1.0563
+[xlmr-src-sw] epoch 2 step 450/625 loss 1.0517
+[xlmr-src-sw] epoch 2 step 500/625 loss 1.0483
+[xlmr-src-sw] epoch 2 step 550/625 loss 1.0440
+[xlmr-src-sw] epoch 2 step 600/625 loss 1.0401
+[xlmr-src-sw] epoch 2: loss 1.0402  dev-en acc 0.5562
+[xlmr-src-sw] avg acc over 15 langs: 0.5023  (5.9 min train)

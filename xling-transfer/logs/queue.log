@@ -1,0 +1,377 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 38073.81it/s]
+[transformers] [1mBertModel LOAD REPORT[0m from: bert-base-multilingual-cased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+bert.pooler.dense.bias                     | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+bert.pooler.dense.weight                   | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[tune-mbert-lr2e-05] epoch 1 step 50/313 loss 1.0940
+[tune-mbert-lr2e-05] epoch 1 step 100/313 loss 1.0366
+[tune-mbert-lr2e-05] epoch 1 step 150/313 loss 0.9748
+[tune-mbert-lr2e-05] epoch 1 step 200/313 loss 0.9354
+[tune-mbert-lr2e-05] epoch 1 step 250/313 loss 0.8993
+[tune-mbert-lr2e-05] epoch 1 step 300/313 loss 0.8802
+[tune-mbert-lr2e-05] epoch 1: loss 0.8743  dev-en acc 0.6908
+[tune-mbert-lr2e-05] epoch 2 step 50/313 loss 0.6060
+[tune-mbert-lr2e-05] epoch 2 step 100/313 loss 0.6180
+[tune-mbert-lr2e-05] epoch 2 step 150/313 loss 0.6052
+[tune-mbert-lr2e-05] epoch 2 step 200/313 loss 0.6104
+[tune-mbert-lr2e-05] epoch 2 step 250/313 loss 0.6103
+[tune-mbert-lr2e-05] epoch 2 step 300/313 loss 0.6082
+[tune-mbert-lr2e-05] epoch 2: loss 0.6055  dev-en acc 0.6944
+[tune-mbert-lr2e-05] avg acc over 1 langs: 0.6944  (2.3 min train)
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 19279.43it/s]
+[transformers] [1mBertModel LOAD REPORT[0m from: bert-base-multilingual-cased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+bert.pooler.dense.bias                     | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+bert.pooler.dense.weight                   | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[tune-mbert-lr3e-05] epoch 1 step 50/313 loss 1.0867
+[tune-mbert-lr3e-05] epoch 1 step 100/313 loss 1.0063
+[tune-mbert-lr3e-05] epoch 1 step 150/313 loss 0.9523
+[tune-mbert-lr3e-05] epoch 1 step 200/313 loss 0.9134
+[tune-mbert-lr3e-05] epoch 1 step 250/313 loss 0.8805
+[tune-mbert-lr3e-05] epoch 1 step 300/313 loss 0.8625
+[tune-mbert-lr3e-05] epoch 1: loss 0.8572  dev-en acc 0.6952
+[tune-mbert-lr3e-05] epoch 2 step 50/313 loss 0.5456
+[tune-mbert-lr3e-05] epoch 2 step 100/313 loss 0.5715
+[tune-mbert-lr3e-05] epoch 2 step 150/313 loss 0.5618
+[tune-mbert-lr3e-05] epoch 2 step 200/313 loss 0.5676
+[tune-mbert-lr3e-05] epoch 2 step 250/313 loss 0.5666
+[tune-mbert-lr3e-05] epoch 2 step 300/313 loss 0.5631
+[tune-mbert-lr3e-05] epoch 2: loss 0.5607  dev-en acc 0.6916
+[tune-mbert-lr3e-05] avg acc over 1 langs: 0.6952  (2.9 min train)
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 21076.37it/s]
+[transformers] [1mBertModel LOAD REPORT[0m from: bert-base-multilingual-cased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+bert.pooler.dense.bias                     | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+bert.pooler.dense.weight                   | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[tune-mbert-lr5e-05] epoch 1 step 50/313 loss 1.0727
+[tune-mbert-lr5e-05] epoch 1 step 100/313 loss 0.9927
+[tune-mbert-lr5e-05] epoch 1 step 150/313 loss 0.9511
+[tune-mbert-lr5e-05] epoch 1 step 200/313 loss 0.9141
+[tune-mbert-lr5e-05] epoch 1 step 250/313 loss 0.8829
+[tune-mbert-lr5e-05] epoch 1 step 300/313 loss 0.8662
+[tune-mbert-lr5e-05] epoch 1: loss 0.8604  dev-en acc 0.6835
+[tune-mbert-lr5e-05] epoch 2 step 50/313 loss 0.5350
+[tune-mbert-lr5e-05] epoch 2 step 100/313 loss 0.5524
+[tune-mbert-lr5e-05] epoch 2 step 150/313 loss 0.5377
+[tune-mbert-lr5e-05] epoch 2 step 200/313 loss 0.5410
+[tune-mbert-lr5e-05] epoch 2 step 250/313 loss 0.5381
+[tune-mbert-lr5e-05] epoch 2 step 300/313 loss 0.5313
+[tune-mbert-lr5e-05] epoch 2: loss 0.5291  dev-en acc 0.6904
+[tune-mbert-lr5e-05] avg acc over 1 langs: 0.6904  (2.7 min train)
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 6634.32it/s]
+[transformers] [1mXLMRobertaModel LOAD REPORT[0m from: xlm-roberta-base
+Key                         | Status     |  | 
+----------------------------+------------+--+-
+lm_head.dense.bias          | UNEXPECTED |  | 
+roberta.pooler.dense.bias   | UNEXPECTED |  | 
+lm_head.layer_norm.bias     | UNEXPECTED |  | 
+lm_head.bias                | UNEXPECTED |  | 
+lm_head.dense.weight        | UNEXPECTED |  | 
+lm_head.layer_norm.weight   | UNEXPECTED |  | 
+roberta.pooler.dense.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[xlmr-main] epoch 1 step 50/625 loss 1.1048
+[xlmr-main] epoch 1 step 100/625 loss 1.1047
+[xlmr-main] epoch 1 step 150/625 loss 1.1037
+[xlmr-main] epoch 1 step 200/625 loss 1.0926
+[xlmr-main] epoch 1 step 250/625 loss 1.0817
+[xlmr-main] epoch 1 step 300/625 loss 1.0756
+[xlmr-main] epoch 1 step 350/625 loss 1.0528
+[xlmr-main] epoch 1 step 400/625 loss 1.0294
+[xlmr-main] epoch 1 step 450/625 loss 1.0043
+[xlmr-main] epoch 1 step 500/625 loss 0.9843
+[xlmr-main] epoch 1 step 550/625 loss 0.9631
+[xlmr-main] epoch 1 step 600/625 loss 0.9466
+[xlmr-main] epoch 1: loss 0.9379  dev-en acc 0.7349
+[xlmr-main] epoch 2 step 50/625 loss 0.6657
+[xlmr-main] epoch 2 step 100/625 loss 0.6489
+[xlmr-main] epoch 2 step 150/625 loss 0.6388
+[xlmr-main] epoch 2 step 200/625 loss 0.6370
+[xlmr-main] epoch 2 step 250/625 loss 0.6325
+[xlmr-main] epoch 2 step 300/625 loss 0.6330
+[xlmr-main] epoch 2 step 350/625 loss 0.6283
+[xlmr-main] epoch 2 step 400/625 loss 0.6254
+[xlmr-main] epoch 2 step 450/625 loss 0.6220
+[xlmr-main] epoch 2 step 500/625 loss 0.6215
+[xlmr-main] epoch 2 step 550/625 loss 0.6170
+[xlmr-main] epoch 2 step 600/625 loss 0.6127
+[xlmr-main] epoch 2: loss 0.6119  dev-en acc 0.7574
+[xlmr-main] avg acc over 15 langs: 0.6693  (6.1 min train)
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 7985.14it/s]
+[transformers] [1mXLMRobertaModel LOAD REPORT[0m from: xlm-roberta-base
+Key                         | Status     |  | 
+----------------------------+------------+--+-
+lm_head.dense.bias          | UNEXPECTED |  | 
+roberta.pooler.dense.bias   | UNEXPECTED |  | 
+lm_head.layer_norm.bias     | UNEXPECTED |  | 
+lm_head.bias                | UNEXPECTED |  | 
+lm_head.dense.weight        | UNEXPECTED |  | 
+lm_head.layer_norm.weight   | UNEXPECTED |  | 
+roberta.pooler.dense.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[xlmr-seed43] epoch 1 step 50/625 loss 1.0988
+[xlmr-seed43] epoch 1 step 100/625 loss 1.0993
+[xlmr-seed43] epoch 1 step 150/625 loss 1.0989
+[xlmr-seed43] epoch 1 step 200/625 loss 1.0892
+[xlmr-seed43] epoch 1 step 250/625 loss 1.0835
+[xlmr-seed43] epoch 1 step 300/625 loss 1.0693
+[xlmr-seed43] epoch 1 step 350/625 loss 1.0570
+[xlmr-seed43] epoch 1 step 400/625 loss 1.0376
+[xlmr-seed43] epoch 1 step 450/625 loss 1.0174
+[xlmr-seed43] epoch 1 step 500/625 loss 0.9958
+[xlmr-seed43] epoch 1 step 550/625 loss 0.9759
+[xlmr-seed43] epoch 1 step 600/625 loss 0.9553
+[xlmr-seed43] epoch 1: loss 0.9473  dev-en acc 0.7265
+[xlmr-seed43] epoch 2 step 50/625 loss 0.6663
+[xlmr-seed43] epoch 2 step 100/625 loss 0.6638
+[xlmr-seed43] epoch 2 step 150/625 loss 0.6590
+[xlmr-seed43] epoch 2 step 200/625 loss 0.6574
+[xlmr-seed43] epoch 2 step 250/625 loss 0.6503
+[xlmr-seed43] epoch 2 step 300/625 loss 0.6503
+[xlmr-seed43] epoch 2 step 350/625 loss 0.6421
+[xlmr-seed43] epoch 2 step 400/625 loss 0.6411
+[xlmr-seed43] epoch 2 step 450/625 loss 0.6359
+[xlmr-seed43] epoch 2 step 500/625 loss 0.6344
+[xlmr-seed43] epoch 2 step 550/625 loss 0.6301
+[xlmr-seed43] epoch 2 step 600/625 loss 0.6249
+[xlmr-seed43] epoch 2: loss 0.6241  dev-en acc 0.7651
+[xlmr-seed43] avg acc over 15 langs: 0.6798  (6.2 min train)
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 6593.71it/s]
+[transformers] [1mXLMRobertaModel LOAD REPORT[0m from: xlm-roberta-base
+Key                         | Status     |  | 
+----------------------------+------------+--+-
+lm_head.dense.bias          | UNEXPECTED |  | 
+roberta.pooler.dense.bias   | UNEXPECTED |  | 
+lm_head.layer_norm.bias     | UNEXPECTED |  | 
+lm_head.bias                | UNEXPECTED |  | 
+lm_head.dense.weight        | UNEXPECTED |  | 
+lm_head.layer_norm.weight   | UNEXPECTED |  | 
+roberta.pooler.dense.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[xlmr-seed44] epoch 1 step 50/625 loss 1.1078
+[xlmr-seed44] epoch 1 step 100/625 loss 1.1038
+[xlmr-seed44] epoch 1 step 150/625 loss 1.1045
+[xlmr-seed44] epoch 1 step 200/625 loss 1.0979
+[xlmr-seed44] epoch 1 step 250/625 loss 1.0930
+[xlmr-seed44] epoch 1 step 300/625 loss 1.0736
+[xlmr-seed44] epoch 1 step 350/625 loss 1.0507
+[xlmr-seed44] epoch 1 step 400/625 loss 1.0278
+[xlmr-seed44] epoch 1 step 450/625 loss 1.0067
+[xlmr-seed44] epoch 1 step 500/625 loss 0.9849
+[xlmr-seed44] epoch 1 step 550/625 loss 0.9658
+[xlmr-seed44] epoch 1 step 600/625 loss 0.9457
+[xlmr-seed44] epoch 1: loss 0.9388  dev-en acc 0.7213
+[xlmr-seed44] epoch 2 step 50/625 loss 0.6689
+[xlmr-seed44] epoch 2 step 100/625 loss 0.6632
+[xlmr-seed44] epoch 2 step 150/625 loss 0.6511
+[xlmr-seed44] epoch 2 step 200/625 loss 0.6449
+[xlmr-seed44] epoch 2 step 250/625 loss 0.6435
+[xlmr-seed44] epoch 2 step 300/625 loss 0.6435
+[xlmr-seed44] epoch 2 step 350/625 loss 0.6415
+[xlmr-seed44] epoch 2 step 400/625 loss 0.6358
+[xlmr-seed44] epoch 2 step 450/625 loss 0.6330
+[xlmr-seed44] epoch 2 step 500/625 loss 0.6310
+[xlmr-seed44] epoch 2 step 550/625 loss 0.6269
+[xlmr-seed44] epoch 2 step 600/625 loss 0.6229
+[xlmr-seed44] epoch 2: loss 0.6197  dev-en acc 0.7643
+[xlmr-seed44] avg acc over 15 langs: 0.6683  (6.2 min train)
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 7583.94it/s]
+[transformers] [1mBertModel LOAD REPORT[0m from: bert-base-multilingual-cased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+bert.pooler.dense.bias                     | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+bert.pooler.dense.weight                   | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[mbert-seed42] epoch 1 step 50/625 loss 1.0992
+[mbert-seed42] epoch 1 step 100/625 loss 1.0390
+[mbert-seed42] epoch 1 step 150/625 loss 0.9715
+[mbert-seed42] epoch 1 step 200/625 loss 0.9331
+[mbert-seed42] epoch 1 step 250/625 loss 0.9024
+[mbert-seed42] epoch 1 step 300/625 loss 0.8849
+[mbert-seed42] epoch 1 step 350/625 loss 0.8638
+[mbert-seed42] epoch 1 step 400/625 loss 0.8492
+[mbert-seed42] epoch 1 step 450/625 loss 0.8375
+[mbert-seed42] epoch 1 step 500/625 loss 0.8269
+[mbert-seed42] epoch 1 step 550/625 loss 0.8171
+[mbert-seed42] epoch 1 step 600/625 loss 0.8087
+[mbert-seed42] epoch 1: loss 0.8047  dev-en acc 0.7209
+[mbert-seed42] epoch 2 step 50/625 loss 0.5493
+[mbert-seed42] epoch 2 step 100/625 loss 0.5421
+[mbert-seed42] epoch 2 step 150/625 loss 0.5395
+[mbert-seed42] epoch 2 step 200/625 loss 0.5332
+[mbert-seed42] epoch 2 step 250/625 loss 0.5286
+[mbert-seed42] epoch 2 step 300/625 loss 0.5301
+[mbert-seed42] epoch 2 step 350/625 loss 0.5235
+[mbert-seed42] epoch 2 step 400/625 loss 0.5244
+[mbert-seed42] epoch 2 step 450/625 loss 0.5210
+[mbert-seed42] epoch 2 step 500/625 loss 0.5213
+[mbert-seed42] epoch 2 step 550/625 loss 0.5189
+[mbert-seed42] epoch 2 step 600/625 loss 0.5172
+[mbert-seed42] epoch 2: loss 0.5176  dev-en acc 0.7237
+[mbert-seed42] avg acc over 15 langs: 0.6173  (5.4 min train)
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 8658.20it/s]
+[transformers] [1mBertModel LOAD REPORT[0m from: bert-base-multilingual-cased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+bert.pooler.dense.bias                     | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+bert.pooler.dense.weight                   | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[mbert-seed43] epoch 1 step 50/625 loss 1.0964
+[mbert-seed43] epoch 1 step 100/625 loss 1.0487
+[mbert-seed43] epoch 1 step 150/625 loss 0.9984
+[mbert-seed43] epoch 1 step 200/625 loss 0.9481
+[mbert-seed43] epoch 1 step 250/625 loss 0.9181
+[mbert-seed43] epoch 1 step 300/625 loss 0.8955
+[mbert-seed43] epoch 1 step 350/625 loss 0.8779
+[mbert-seed43] epoch 1 step 400/625 loss 0.8642
+[mbert-seed43] epoch 1 step 450/625 loss 0.8524
+[mbert-seed43] epoch 1 step 500/625 loss 0.8362
+[mbert-seed43] epoch 1 step 550/625 loss 0.8258
+[mbert-seed43] epoch 1 step 600/625 loss 0.8141
+[mbert-seed43] epoch 1: loss 0.8111  dev-en acc 0.7040
+[mbert-seed43] epoch 2 step 50/625 loss 0.5544
+[mbert-seed43] epoch 2 step 100/625 loss 0.5481
+[mbert-seed43] epoch 2 step 150/625 loss 0.5608
+[mbert-seed43] epoch 2 step 200/625 loss 0.5646
+[mbert-seed43] epoch 2 step 250/625 loss 0.5583
+[mbert-seed43] epoch 2 step 300/625 loss 0.5533
+[mbert-seed43] epoch 2 step 350/625 loss 0.5465
+[mbert-seed43] epoch 2 step 400/625 loss 0.5433
+[mbert-seed43] epoch 2 step 450/625 loss 0.5387
+[mbert-seed43] epoch 2 step 500/625 loss 0.5357
+[mbert-seed43] epoch 2 step 550/625 loss 0.5326
+[mbert-seed43] epoch 2 step 600/625 loss 0.5302
+[mbert-seed43] epoch 2: loss 0.5294  dev-en acc 0.7261
+[mbert-seed43] avg acc over 15 langs: 0.6131  (5.4 min train)
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 9228.44it/s]
+[transformers] [1mBertModel LOAD REPORT[0m from: bert-base-multilingual-cased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+bert.pooler.dense.bias                     | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+bert.pooler.dense.weight                   | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[mbert-seed44] epoch 1 step 50/625 loss 1.0910
+[mbert-seed44] epoch 1 step 100/625 loss 1.0270
+[mbert-seed44] epoch 1 step 150/625 loss 0.9706
+[mbert-seed44] epoch 1 step 200/625 loss 0.9304
+[mbert-seed44] epoch 1 step 250/625 loss 0.9096
+[mbert-seed44] epoch 1 step 300/625 loss 0.8827
+[mbert-seed44] epoch 1 step 350/625 loss 0.8633
+[mbert-seed44] epoch 1 step 400/625 loss 0.8489
+[mbert-seed44] epoch 1 step 450/625 loss 0.8377
+[mbert-seed44] epoch 1 step 500/625 loss 0.8240
+[mbert-seed44] epoch 1 step 550/625 loss 0.8174
+[mbert-seed44] epoch 1 step 600/625 loss 0.8090
+[mbert-seed44] epoch 1: loss 0.8051  dev-en acc 0.7084
+[mbert-seed44] epoch 2 step 50/625 loss 0.5694
+[mbert-seed44] epoch 2 step 100/625 loss 0.5605
+[mbert-seed44] epoch 2 step 150/625 loss 0.5535
+[mbert-seed44] epoch 2 step 200/625 loss 0.5478
+[mbert-seed44] epoch 2 step 250/625 loss 0.5446
+[mbert-seed44] epoch 2 step 300/625 loss 0.5471
+[mbert-seed44] epoch 2 step 350/625 loss 0.5452
+[mbert-seed44] epoch 2 step 400/625 loss 0.5404
+[mbert-seed44] epoch 2 step 450/625 loss 0.5385
+[mbert-seed44] epoch 2 step 500/625 loss 0.5377
+[mbert-seed44] epoch 2 step 550/625 loss 0.5345
+[mbert-seed44] epoch 2 step 600/625 loss 0.5310
+[mbert-seed44] epoch 2: loss 0.5292  dev-en acc 0.7289
+[mbert-seed44] avg acc over 15 langs: 0.6179  (5.4 min train)
+translating de
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+/Users/pgros/Documents/Private_Capu/xling-transfer/.venv/lib/python3.11/site-packages/transformers/models/marian/tokenization_marian.py:176: UserWarning: Recommended: pip install sacremoses.
+  warnings.warn("Recommended: pip install sacremoses.")
+Traceback (most recent call last):
+  File "/Users/pgros/Documents/Private_Capu/xling-transfer/scripts/translate_test.py", line 84, in <module>
+    main()
+  File "/Users/pgros/Documents/Private_Capu/xling-transfer/scripts/translate_test.py", line 67, in main
+    prem = translate([e.premise for e in ex], lang, device)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/pgros/Documents/Private_Capu/xling-transfer/.venv/lib/python3.11/site-packages/torch/utils/_contextlib.py", line 157, in no_grad
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/pgros/Documents/Private_Capu/xling-transfer/scripts/translate_test.py", line 35, in translate
+    tok, mt = AutoTokenizer.from_pretrained(name), MarianMTModel.from_pretrained(name).to(device).eval()
+                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/pgros/Documents/Private_Capu/xling-transfer/.venv/lib/python3.11/site-packages/transformers/modeling_utils.py", line 4406, in from_pretrained
+    config, dtype = _get_dtype(
+                    ^^^^^^^^^^^
+  File "/Users/pgros/Documents/Private_Capu/xling-transfer/.venv/lib/python3.11/site-packages/transformers/modeling_utils.py", line 842, in _get_dtype
+    state_dict = load_state_dict(
+                 ^^^^^^^^^^^^^^^^
+  File "/Users/pgros/Documents/Private_Capu/xling-transfer/.venv/lib/python3.11/site-packages/transformers/modeling_utils.py", line 365, in load_state_dict
+    return torch.load(checkpoint_path, map_location=map_location, weights_only=weights_only, **extra_args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/pgros/Documents/Private_Capu/xling-transfer/.venv/lib/python3.11/site-packages/torch/serialization.py", line 1621, in load
+    return _legacy_load(
+           ^^^^^^^^^^^^^
+  File "/Users/pgros/Documents/Private_Capu/xling-transfer/.venv/lib/python3.11/site-packages/torch/serialization.py", line 1653, in _legacy_load
+    raise pickle.UnpicklingError(
+_pickle.UnpicklingError: Cannot use ``weights_only=True`` with a checkpoint that is not in the zipfile format, such as one saved before PyTorch 1.6 or with ``_use_new_zipfile_serialization=False``. If the file is from a trusted source, load it with ``weights_only=False`` and re-save it with ``torch.save``. In PyTorch 2.6, we changed the default value of the `weights_only` argument in `torch.load` from `False` to `True`. Re-running `torch.load` with `weights_only` set to `False` will likely succeed, but it can result in arbitrary code execution. Do it only if you got the file from a trusted source.

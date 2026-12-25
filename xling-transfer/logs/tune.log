@@ -1,0 +1,116 @@
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 9710.63it/s]
+[transformers] [1mXLMRobertaModel LOAD REPORT[0m from: xlm-roberta-base
+Key                         | Status     |  | 
+----------------------------+------------+--+-
+lm_head.layer_norm.bias     | UNEXPECTED |  | 
+lm_head.dense.weight        | UNEXPECTED |  | 
+lm_head.dense.bias          | UNEXPECTED |  | 
+roberta.pooler.dense.weight | UNEXPECTED |  | 
+roberta.pooler.dense.bias   | UNEXPECTED |  | 
+lm_head.layer_norm.weight   | UNEXPECTED |  | 
+lm_head.bias                | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[tune-lr1e-05] epoch 1 step 50/313 loss 1.1152
+[tune-lr1e-05] epoch 1 step 100/313 loss 1.1104
+[tune-lr1e-05] epoch 1 step 150/313 loss 1.1040
+[tune-lr1e-05] epoch 1 step 200/313 loss 1.0949
+[tune-lr1e-05] epoch 1 step 250/313 loss 1.0861
+[tune-lr1e-05] epoch 1 step 300/313 loss 1.0757
+[tune-lr1e-05] epoch 1: loss 1.0716  dev-en acc 0.4843
+[tune-lr1e-05] epoch 2 step 50/313 loss 0.9462
+[tune-lr1e-05] epoch 2 step 100/313 loss 0.9424
+[tune-lr1e-05] epoch 2 step 150/313 loss 0.9222
+[tune-lr1e-05] epoch 2 step 200/313 loss 0.9231
+[tune-lr1e-05] epoch 2 step 250/313 loss 0.9124
+[tune-lr1e-05] epoch 2 step 300/313 loss 0.9079
+[tune-lr1e-05] epoch 2: loss 0.9034  dev-en acc 0.6197
+[tune-lr1e-05] avg acc over 1 langs: 0.6197  (2.6 min train)
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 10450.88it/s]
+[transformers] [1mXLMRobertaModel LOAD REPORT[0m from: xlm-roberta-base
+Key                         | Status     |  | 
+----------------------------+------------+--+-
+lm_head.layer_norm.bias     | UNEXPECTED |  | 
+lm_head.dense.weight        | UNEXPECTED |  | 
+lm_head.dense.bias          | UNEXPECTED |  | 
+roberta.pooler.dense.weight | UNEXPECTED |  | 
+roberta.pooler.dense.bias   | UNEXPECTED |  | 
+lm_head.layer_norm.weight   | UNEXPECTED |  | 
+lm_head.bias                | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[tune-lr2e-05] epoch 1 step 50/313 loss 1.1160
+[tune-lr2e-05] epoch 1 step 100/313 loss 1.1103
+[tune-lr2e-05] epoch 1 step 150/313 loss 1.1066
+[tune-lr2e-05] epoch 1 step 200/313 loss 1.0970
+[tune-lr2e-05] epoch 1 step 250/313 loss 1.0851
+[tune-lr2e-05] epoch 1 step 300/313 loss 1.0676
+[tune-lr2e-05] epoch 1: loss 1.0618  dev-en acc 0.6000
+[tune-lr2e-05] epoch 2 step 50/313 loss 0.8765
+[tune-lr2e-05] epoch 2 step 100/313 loss 0.8775
+[tune-lr2e-05] epoch 2 step 150/313 loss 0.8556
+[tune-lr2e-05] epoch 2 step 200/313 loss 0.8498
+[tune-lr2e-05] epoch 2 step 250/313 loss 0.8378
+[tune-lr2e-05] epoch 2 step 300/313 loss 0.8304
+[tune-lr2e-05] epoch 2: loss 0.8265  dev-en acc 0.6775
+[tune-lr2e-05] avg acc over 1 langs: 0.6775  (3.2 min train)
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 6568.92it/s]
+[transformers] [1mXLMRobertaModel LOAD REPORT[0m from: xlm-roberta-base
+Key                         | Status     |  | 
+----------------------------+------------+--+-
+lm_head.layer_norm.bias     | UNEXPECTED |  | 
+lm_head.dense.weight        | UNEXPECTED |  | 
+lm_head.dense.bias          | UNEXPECTED |  | 
+roberta.pooler.dense.weight | UNEXPECTED |  | 
+roberta.pooler.dense.bias   | UNEXPECTED |  | 
+lm_head.layer_norm.weight   | UNEXPECTED |  | 
+lm_head.bias                | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[tune-lr3e-05] epoch 1 step 50/313 loss 1.1147
+[tune-lr3e-05] epoch 1 step 100/313 loss 1.1094
+[tune-lr3e-05] epoch 1 step 150/313 loss 1.1054
+[tune-lr3e-05] epoch 1 step 200/313 loss 1.1045
+[tune-lr3e-05] epoch 1 step 250/313 loss 1.0945
+[tune-lr3e-05] epoch 1 step 300/313 loss 1.0839
+[tune-lr3e-05] epoch 1: loss 1.0789  dev-en acc 0.5747
+[tune-lr3e-05] epoch 2 step 50/313 loss 0.9021
+[tune-lr3e-05] epoch 2 step 100/313 loss 0.8934
+[tune-lr3e-05] epoch 2 step 150/313 loss 0.8691
+[tune-lr3e-05] epoch 2 step 200/313 loss 0.8597
+[tune-lr3e-05] epoch 2 step 250/313 loss 0.8439
+[tune-lr3e-05] epoch 2 step 300/313 loss 0.8336
+[tune-lr3e-05] epoch 2: loss 0.8277  dev-en acc 0.6928
+[tune-lr3e-05] avg acc over 1 langs: 0.6928  (3.1 min train)
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 7771.91it/s]
+[transformers] [1mXLMRobertaModel LOAD REPORT[0m from: xlm-roberta-base
+Key                         | Status     |  | 
+----------------------------+------------+--+-
+lm_head.layer_norm.bias     | UNEXPECTED |  | 
+lm_head.dense.weight        | UNEXPECTED |  | 
+lm_head.dense.bias          | UNEXPECTED |  | 
+roberta.pooler.dense.weight | UNEXPECTED |  | 
+roberta.pooler.dense.bias   | UNEXPECTED |  | 
+lm_head.layer_norm.weight   | UNEXPECTED |  | 
+lm_head.bias                | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+[tune-lr5e-05] epoch 1 step 50/313 loss 1.1138
+[tune-lr5e-05] epoch 1 step 100/313 loss 1.1097
+[tune-lr5e-05] epoch 1 step 150/313 loss 1.1013
+[tune-lr5e-05] epoch 1 step 200/313 loss 1.0919
+[tune-lr5e-05] epoch 1 step 250/313 loss 1.0753
+[tune-lr5e-05] epoch 1 step 300/313 loss 1.0625
+[tune-lr5e-05] epoch 1: loss 1.0593  dev-en acc 0.5602
+[tune-lr5e-05] epoch 2 step 50/313 loss 0.9062
+[tune-lr5e-05] epoch 2 step 100/313 loss 0.8914
+[tune-lr5e-05] epoch 2 step 150/313 loss 0.8703
+[tune-lr5e-05] epoch 2 step 200/313 loss 0.8663
+[tune-lr5e-05] epoch 2 step 250/313 loss 0.8561
+[tune-lr5e-05] epoch 2 step 300/313 loss 0.8436
+[tune-lr5e-05] epoch 2: loss 0.8384  dev-en acc 0.6707
+[tune-lr5e-05] avg acc over 1 langs: 0.6707  (3.1 min train)

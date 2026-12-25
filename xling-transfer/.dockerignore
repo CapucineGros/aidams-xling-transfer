@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+logs/
+data/raw/
+.git/
+report/
+results/errors.csv
