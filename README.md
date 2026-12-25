@@ -83,6 +83,8 @@ streamlit run app.py
 
 Tabs: single pair (example selector across languages, probability bars, occlusion-based highlighting of influential words, latency and model size), batch upload (CSV or TXT, `premise ||| hypothesis`, max 200 rows), and results across languages. Invalid input (empty text, bad files) shows an error message. It needs `models/checkpoints/xlmr-main.pt`, which `train.py` writes.
 
+Cf. `demo.mp4`
+
 ## Docker
 
 ```bash
